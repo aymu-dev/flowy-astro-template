@@ -1,6 +1,6 @@
 {
   "name": "flowy-astro-template",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Flowy is a multi-page Astro 7 + Tailwind CSS v4 template for SaaS products, with gradient product mockups, React islands for menus and motion, and sections that can each be installed on their own.",

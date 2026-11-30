@@ -21,7 +21,7 @@ export const pricing = {
   } satisfies ComponentProps<typeof PageHeading>,
   plans: {
     periods: { monthly: 'Billed Monthly', yearly: 'Billed Yearly', note: '(20% off)' },
-    /* Yearly prices are the yearly figures: 20% off monthly, rounded down. */
+    /* Yearly prices are 20% off monthly, rounded down. */
     plans: [
       {
         name: 'Free',
