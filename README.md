@@ -100,6 +100,19 @@ How the parts fit:
 Keep `site.themeColor` equal to `--color-bg`. A commented dark-mode block at the end of `theme.css` shows how to
 redefine the tokens for a dark theme.
 
+## Add one section to another project
+
+Every section in Flowy is also its own product on Aymu. If you only want the pricing table or the hero in a
+site you already have, your AI coding tool can add it for you. Connect the [Aymu MCP server](https://aymu.dev/mcp?utm_source=github&utm_medium=readme&utm_campaign=flowy&utm_content=mcp)
+(it signs you in through your browser, no API key) or run:
+
+```bash
+npx aymu add section <section id>
+```
+
+You'll find the id and a ready prompt on each section's page on [aymu.dev](https://aymu.dev/templates/flowy?utm_source=github&utm_medium=readme&utm_campaign=flowy&utm_content=sections). A free
+Aymu account is enough for Flowy's sections. You see the planned file changes before anything is written.
+
 ## Fonts
 
 Headings and text use **IBM Plex Sans** (variable, weights 100–700) from `@fontsource-variable/ibm-plex-sans`,
@@ -167,6 +180,19 @@ Without JavaScript every element shows in its final place, the FAQ opens nativel
 Vercel, S3 and similar). Set `site` in `astro.config.mjs` to your production URL first: it is used for canonical
 links and absolute Open Graph URLs. Replace `public/og-default.png` (1200×630, the default social image named in `site.ogImage`) with
 your own, or set `ogImage` to `null`.
+
+## More templates in this style
+
+Flowy is free. These paid templates on Aymu have a similar look, and come with the same section by section
+install.
+
+<table><tr>
+<td width="33%" valign="top"><a href="https://aymu.dev/templates/glassy?utm_source=github&utm_medium=readme&utm_campaign=flowy&utm_content=more-glassy"><img src="https://media.aymu.dev/media/ast_01m8e2anp3fnh17kch238zm71s/1280.png" alt="Glassy Astro template"></a><br><b>Glassy</b><br>SaaS landing page with pastel bento cards</td>
+<td width="33%" valign="top"><a href="https://aymu.dev/templates/tasky?utm_source=github&utm_medium=readme&utm_campaign=flowy&utm_content=more-tasky"><img src="https://media.aymu.dev/media/ast_01m8e40z7f3f2xnyz1dfzd9xj0/1280.png" alt="Tasky Astro template"></a><br><b>Tasky</b><br>Bright task app SaaS with dashboard mockups</td>
+<td width="33%" valign="top"><a href="https://aymu.dev/templates/boost?utm_source=github&utm_medium=readme&utm_campaign=flowy&utm_content=more-boost"><img src="https://media.aymu.dev/media/ast_01m8dxe55c5vyzj4g9nw91vrgp/1280.png" alt="Boost Astro template"></a><br><b>Boost</b><br>Fintech SaaS in deep green, with three home layouts</td>
+</tr></table>
+
+See all of them at [aymu.dev](https://aymu.dev/?utm_source=github&utm_medium=readme&utm_campaign=flowy&utm_content=more-all).
 
 ## Licence
 
